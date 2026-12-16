@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0.uasset",
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Maps/Rotunda.umap",
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0_Inst.uasset",
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0_Inst1.uasset",
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0_Inst2.uasset",
+				"C:/Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0_Inst3.uasset"
+			]
+		}
+	]
+}
