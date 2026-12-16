@@ -3147,3 +3147,99 @@ Sampler Limit: 32
 [2026.12.16-15.12.44:448][208]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.16-15.12.44:449][208]AssetCheck: /Game/Materials/M_Testing_0_Inst3 Validating asset
 [2026.12.16-15.16.53:359][904]LogDerivedDataCache: C:/Users/raimondo/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.16-15.21.11:883][617]LogSlate: Window 'Message' being destroyed
+[2026.12.16-15.21.11:887][617]Message dialog closed, result: Yes, title: Message, text: Would you like to apply the changes of the modified material to the original material?
+/Game/Materials/M_Testing_0.M_Testing_0
+(Selecting 'No' will cause all changes to be lost!)
+[2026.12.16-15.21.13:242][617]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.12.16-15.21.13:393][617]LogUObjectHash: Compacting FUObjectHashTables data took   0.24ms
+[2026.12.16-15.21.13:412][617]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.12.16-15.21.20:166][617]LogSlate: Window 'Save Content' being destroyed
+[2026.12.16-15.21.20:184][617]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-15.21.20:214][617]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Materials/M_Testing_0] ([1] browsable assets)...
+[2026.12.16-15.21.20:251][617]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Materials/M_Testing_0.M_Testing_0]
+[2026.12.16-15.21.20:252][617]OBJ SavePackage: Finished generating thumbnails for package [/Game/Materials/M_Testing_0]
+[2026.12.16-15.21.20:252][617]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Materials/M_Testing_0" FILE="../../../../../Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0.uasset" SILENT=true
+[2026.12.16-15.21.20:261][617]LogSavePackage: Moving output files for package: /Game/Materials/M_Testing_0
+[2026.12.16-15.21.20:262][617]LogSavePackage: Moving '../../../../../Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Saved/M_Testing_0746147F8494DCA72BF3CC69F40D0561E.tmp' to '../../../../../Users/raimondo/Downloads/MaterialsBase/MaterialsBase/Content/Materials/M_Testing_0.uasset'
+[2026.12.16-15.21.20:268][617]LogFileHelpers: InternalPromptForCheckoutAndSave took 83.915 ms (total: 4.21 sec)
+[2026.12.16-15.21.20:287][617]LogStall: Shutdown...
+[2026.12.16-15.21.20:288][617]LogStall: Shutdown complete.
+[2026.12.16-15.21.20:377][617]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:377][617]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:411][617]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:412][617]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:444][617]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:444][617]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:474][617]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:474][617]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:501][617]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:501][617]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:523][617]LogSlate: Window 'MaterialsBase - Unreal Editor' being destroyed
+[2026.12.16-15.21.20:614][617]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-15.21.20:614][617]LogContentValidation: Enabled validators:
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-15.21.20:614][617]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-15.21.20:614][617]AssetCheck: /Game/Materials/M_Testing_0 Validating asset
+[2026.12.16-15.21.20:668][617]LogUObjectHash: Compacting FUObjectHashTables data took   0.38ms
+[2026.12.16-15.21.20:678][617]Cmd: QUIT_EDITOR
+[2026.12.16-15.21.20:678][618]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.16-15.21.20:681][618]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.16-15.21.20:684][618]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.16-15.21.20:684][618]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.16-15.21.20:685][618]LogWorld: UWorld::CleanupWorld for Rotunda, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:685][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:688][618]LogStylusInput: Shutting down StylusInput subsystem.
+[2026.12.16-15.21.20:688][618]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.16-15.21.20:689][618]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.16-15.21.20:693][618]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:693][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:693][618]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:693][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:693][618]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-15.21.20:693][618]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-15.21.20:693][618]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.16-15.21.20:693][618]LogHttp: Warning: 	Sleeping 0.500s to wait for 1 outstanding Http Requests.
+[2026.12.16-15.21.21:194][618]LogStudioTelemetry: Ended StudioTelemetry Session
+[2026.12.16-15.21.21:207][618]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.16-15.21.21:209][618]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.16-15.21.21:209][618]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.16-15.21.21:209][618]LogAudio: Display: Audio Device unregistered from world 'Rotunda'.
+[2026.12.16-15.21.21:209][618]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.16-15.21.21:209][618]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=4
+[2026.12.16-15.21.21:211][618]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=2
+[2026.12.16-15.21.21:218][618]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.16-15.21.21:218][618]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.16-15.21.21:219][618]LogWindowsTextInputMethodSystem: Activated input method: Eesti (Eesti) - (Keyboard).
+[2026.12.16-15.21.21:221][618]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.16-15.21.21:222][618]LogExit: Preparing to exit.
+[2026.12.16-15.21.21:242][618]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.12.16-15.21.22:202][618]LogEditorDataStorage: Deinitializing
+[2026.12.16-15.21.22:268][618]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.16-15.21.22:292][618]LogExit: Editor shut down
+[2026.12.16-15.21.22:294][618]LogExit: Transaction tracking system shut down
+[2026.12.16-15.21.22:384][618]LogExit: Object subsystem successfully closed.
+[2026.12.16-15.21.22:455][618]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.12.16-15.21.22:588][618]LogMemoryProfiler: Shutdown
+[2026.12.16-15.21.22:588][618]LogNetworkingProfiler: Shutdown
+[2026.12.16-15.21.22:588][618]LoadingProfiler: Shutdown
+[2026.12.16-15.21.22:588][618]LogTimingProfiler: Shutdown
+[2026.12.16-15.21.22:588][618]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.16-15.21.22:588][618]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.16-15.21.22:855][618]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.16-15.21.22:877][618]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.16-15.21.22:877][618]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B8ECC6F86-4F57-D3DE-2F22-8DB56984EC26%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=7752acbe43801d1e2370f1a86a28c4ff%7C%7C8776ff13-7614-4f53-99b4-77ac67d50288&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.16-15.21.22:908][618]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.16-15.21.22:913][618]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.16-15.21.22:914][618]RenderDocPlugin: plugin has been unloaded.
+[2026.12.16-15.21.22:917][618]LogXGEController: Cleaning working directory: C:/Users/raimondo/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.12.16-15.21.22:919][618]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2026.12.16-15.21.22:919][618]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2026.12.16-15.21.22:919][618]LogPakFile: Destroying PakPlatformFile
+[2026.12.16-15.21.23:101][618]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.16-15.21.23:182][618]LogExit: Exiting.
+[2026.12.16-15.21.23:207][618]Log file closed, 12/16/26 17:21:23
